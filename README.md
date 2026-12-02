@@ -5,6 +5,18 @@ Start from one site you like — measure its look (type, spacing, color, layout)
 
 **→ https://equalook.burbielab.com** (무료 · Free)
 
+![틀을 바꿔 가며 짓기 / switching templates](img/00_templates.gif)
+
+| 넣기 · 다듬기 · 채우기 · 받기 / Add · Tune · Fill · Download | 지은 화면 / Built page |
+|---|---|
+| ![start](img/01_start.png) | ![built](img/02_built.png) |
+
+원본보다 글이 적은 자리에는 «＋글» — 누르면 더하고, 다시 누르면 뺍니다. / A «＋» mark where the original had more text — click to add, click again to remove.
+
+| 누르기 전 / Before | 누른 뒤 / After |
+|---|---|
+| ![before](img/03_like_before.png) | ![after](img/04_like_after.png) |
+
 - 사이트 글 · 그림 · 로고는 가져오지 않습니다. 숫자만 잽니다. / Only numbers are measured — no text, images or logos are copied.
 - 견본 글은 짧게 둡니다. 원본과 더 닮게 하고 싶은 자리에는 «＋» 표시가 뜹니다. / Placeholder text stays short; a «＋» mark shows where adding more would look closer to the original.
 
@@ -34,3 +46,5 @@ console.log(r.dpr, r.conf);
 The two files under `src/` are MIT (see LICENSE). The Equalook service, engine, name and artwork are not included; all rights reserved.
 
 만든 곳 / Made by **[burbielab](https://burbielab.com)**
+
+사진 / Photos: StockSnap (CC0).
